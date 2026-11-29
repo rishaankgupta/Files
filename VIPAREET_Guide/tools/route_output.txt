@@ -1,0 +1,70 @@
+1. CLASSROOM GAME: 20 drivers, 1 min per driver, fixed roads 25 min
+ without shortcut: 0 moves
+   S-P-E       10 drivers    35.00 min
+   S-Q-E       10 drivers    35.00 min
+   average 35.00 min
+   move  1: one driver S-P-E -> S-P-Q-E   potential 521 -> 510
+   move  2: one driver S-P-E -> S-P-Q-E   potential 510 -> 500
+   move  3: one driver S-P-E -> S-P-Q-E   potential 500 -> 491
+   move  4: one driver S-P-E -> S-P-Q-E   potential 491 -> 483
+   move  5: one driver S-P-E -> S-P-Q-E   potential 483 -> 476
+   move  6: one driver S-P-E -> S-P-Q-E   potential 476 -> 470
+   move  7: one driver S-P-E -> S-P-Q-E   potential 470 -> 465
+   move  8: one driver S-Q-E -> S-P-E   potential 465 -> 460
+   move  9: one driver S-P-E -> S-P-Q-E   potential 460 -> 455
+   move 10: one driver S-Q-E -> S-P-E   potential 455 -> 451
+   move 11: one driver S-P-E -> S-P-Q-E   potential 451 -> 446
+   move 12: one driver S-Q-E -> S-P-E   potential 446 -> 443
+   move 13: one driver S-P-E -> S-P-Q-E   potential 443 -> 438
+   move 14: one driver S-Q-E -> S-P-E   potential 438 -> 436
+   move 15: one driver S-P-E -> S-P-Q-E   potential 436 -> 431
+   move 16: one driver S-Q-E -> S-P-E   potential 431 -> 430
+   move 17: one driver S-P-E -> S-P-Q-E   potential 430 -> 425
+   move 18: one driver S-Q-E -> S-P-Q-E   potential 425 -> 420
+ with free shortcut P-Q: 18 moves
+   S-P-E        0 drivers    45.00 min
+   S-P-Q-E     20 drivers    40.00 min
+   S-Q-E        0 drivers    45.00 min
+   average 40.00 min
+
+2. TEXTBOOK CHECK: 4,000 cars, T/100 min, fixed roads 45 min
+ without shortcut: 0 moves
+   S-P-E     2000 drivers    65.00 min
+   S-Q-E     2000 drivers    65.00 min
+   average 65.00 min
+ with free shortcut P-Q: 3999 moves
+   S-P-E        0 drivers    85.00 min
+   S-P-Q-E   4000 drivers    80.00 min
+   S-Q-E        0 drivers    85.00 min
+   average 80.00 min
+
+3. TEST EACH POSSIBLE NEW ROAD (classroom game)
+   add P-Q (0 min): average 35.00 -> 40.00 min  HURTS
+   add Q-P (0 min): average 35.00 -> 35.00 min  no change
+
+4. A SHORTCUT THAT TAKES c MINUTES, compared with the spring formula
+   (2,000 drivers at 0.01 min each: same totals as the game, smoother changes)
+    c   20 drivers   2,000 drivers   spring formula
+    0      40.00        40.00           40.00
+    1      41.00        41.00           41.00
+    2      42.00        42.00           42.00
+    3      43.00        43.00           43.00
+    4      44.00        44.00           44.00
+    5      43.10        44.98           45.00
+    6      42.20        43.98           44.00
+    7      41.30        42.98           43.00
+    8      40.40        41.98           42.00
+    9      39.50        40.98           41.00
+   10      38.60        39.99           40.00
+   11      38.35        38.99           39.00
+   12      38.00        38.00           38.00
+   13      37.00        37.00           37.00
+   14      36.00        36.00           36.00
+   15      35.00        35.00           35.00
+   16      35.00        35.00           35.00
+   17      35.00        35.00           35.00
+   18      35.00        35.00           35.00
+   19      35.00        35.00           35.00
+   20      35.00        35.00           35.00
+
+   graph saved as shortcut_sweep.png
