@@ -7,6 +7,7 @@ Start with **VIPAREET_Complete_Guide.pdf**. It has 59 pages, in English and Hing
 | Folder / file | What it is |
 |---|---|
 | `VIPAREET_Complete_Guide.*` | The guide: idea, science, derivation, real-world effects, materials, 4-week plan, build, calibration, experiment, game, program, simulator, spreadsheet, results, stall, judges' questions, troubleshooting, appendices |
+| `Materials_Checklist.pdf` / `.docx` / `.md` | Every material in 3 tables (core parts of the model, helping items, game and stall), each with its exact specification, quantity and where to check in school first |
 | `3D_print_files/` | 6 STL files (top bar, ruler clip, link tabs, catch tray, 20 car tokens, 24 string tags); all print flat with no supports |
 | `Programs/route_equilibrium.py` | Investigation 3. Type it yourselves, stage by stage (guide chapter 14) |
 | `Programs/viparet_simulator.py` | Slider simulator for the stall (guide chapter 15) |

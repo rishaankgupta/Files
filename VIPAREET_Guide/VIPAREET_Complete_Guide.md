@@ -418,8 +418,8 @@ Give these tables to Director Ma'am. 'Qty' includes spares. Costs are rough esti
 | A3 | Plywood shelf, 450 x 60 x 18 mm | 1 | top arm; the top bar is screwed to its front edge | upar ki patti; top bar iske aage wale kinaare par |
 | A4 | Plywood braces, right triangles 200 x 90 mm, 18 mm thick | 2 | keep the backboard upright (behind it) | backboard ko seedha rakhne ke liye (peeche) |
 | A5 | Steel L-brackets about 50 mm, with screws | 4 | 2 under the shelf, 2 at the board's foot | 2 shelf ke neeche, 2 board ke pair par |
-| A6 | Wood screws 3.5 x 30 mm (about 20) and 4 x 40 mm (about 8) | 28 | joining wood | lakdi jodne ke liye |
-| A7 | White wood glue (small bottle) | 1 | with the screws | screws ke saath |
+| A6 | Wood screws: 16 pan-head 3.5 x 12 mm (L-brackets); 4 of 3.5 x 30 mm (through the board into the braces); 4 of 4 x 40 mm (up through the base into the braces) | 24 | joining wood (longer screws would come out of the 12 mm board) | lakdi jodna (lambe screws 12 mm board ke peeche se nikal jaayenge) |
+| A7 | White wood glue (small bottle) | 1 | wood joints; also pastes the chart paper | lakdi ke jod; chart paper bhi chipkaata hai |
 | A8 | White chart paper (full sheet) or white paint | 1 | clean white background for photos | photo ke liye saaf safed background |
 | A9 | Sandpaper, 120 grit | 2 | smooth edges | kinaare chikne karne |
 
@@ -434,7 +434,7 @@ Give these tables to Director Ma'am. 'Qty' includes spares. Costs are rough esti
 | B4 | VP04_catch_tray.stl (150 x 110 x 25 mm) | 1 | catches the weight if anything breaks | kuch toote toh weight pakadti hai |
 | B5 | VP05_car_tokens_x20.stl | 1 plate (20 cars) | cars on the game map | game map par cars |
 | B6 | VP06_string_tags_x24.stl | 1 plate (24 tags) | labels for stored string pairs | rakhi hui string pairs ke labels |
-| B7 | PLA filament (about 250 g in total) + screws: 4 countersunk 3.5 x 20 mm (top bar), 4 pan-head 3.5 x 16 mm (clips), 2 small (tray) | - | printing and fixing | print aur fitting |
+| B7 | PLA filament (about 250 g in total) + screws: 4 countersunk 3.5 x 20 mm (top bar), 6 pan-head 3.5 x 12 mm (4 for the ruler clips, 2 for the tray) | - | printing and fixing | print aur fitting |
 
 ![Figure 4. The six print files (rendered previews).](figs/parts_preview.png)
 
@@ -448,27 +448,30 @@ Give these tables to Director Ma'am. 'Qty' includes spares. Costs are rough esti
 | # | Item and specification | Qty | Used for | Kis kaam ka |
 |---|---|---|---|---|
 | C1 | Extension (tension) springs with a hook at each end, all from ONE pack: unloaded length about 5-8 cm, wire about 0.5 mm, outer diameter 8-12 mm, stretching about 8-10 cm under 200 g (k near 20 N/m), safe to at least 250 g | 8-10 | springs A and B (you choose the best pair) | springs A aur B (best pair chunoge) |
-| C2 | Steel split rings (key rings), all the same size, inner diameter about 10-14 mm | 6 | joints P, Q, E + spares | jod P, Q, E + spare |
+| C2 | Steel split rings (key rings), all the same size, inner diameter at least 13 mm (they must slide over the 12 mm peg caps) | 8 | joints P, Q, E; rings S and B1 if needed (chapter 9.4); spares | jod P, Q, E; zaroorat ho toh rings S aur B1 (chapter 9.4); spare |
 | C3 | Split-ring opener pliers (fishing or jewellery shop) or a thin flat screwdriver | 1 | opening the rings | rings kholne ke liye |
 | C4 | Braided fishing line (PE braid), 20-30 lb, at least 30 m | 1 spool | the safety strings | safety strings |
 | C5 | Smooth steel wire nails, 3 mm x 40 mm, with a head | 3 | the pull-out pin (+2 spares) | nikaalne wala pin (+2 spare) |
 | C6 | Strong sewing thread | 1 m | tied to the pin's head for pulling | pin ke sir par baandh kar kheenchne ke liye |
 | C7 | Super glue (cyanoacrylate) | 1 tube | locks the string knots | string ki gaanth pakki karna |
 | C8 | Bamboo skewer + clear tape | 1 | the pointer on the weight hanger | weight hanger par pointer |
-| C9 | Small zip bags or cards | 20 | storing string pairs | string pairs rakhna |
+| C9 | Small zip bags (one per spring) and cards (one per string pair, with a printed tag) | 10 bags + 20 cards | storing springs and string pairs | springs aur string pairs rakhna |
+| C10 | Small soft cloth | 1 | lines the catch tray | catch tray ke andar bichhana |
 
 ### 5.4 Weights and measuring instruments
 *5.4 Weights aur napne ke yantra*
 
 | # | Item | Qty | Used for | Kis kaam ka |
 |---|---|---|---|---|
-| D1 | Slotted mass set with hanger (to make 20 g steps up to 250 g, and exactly 150 g and 200 g) | 1 set | calibration loads and the two weights W1, W2 | calibration loads aur do weights W1, W2 |
+| D1 | Slotted mass set with hanger: the hanger needs an OPEN hook that fits over the 8 mm peg (if it has a closed loop, add a small S-hook and never remove it); 20 g steps up to 250 g (50 g steps also work); at least 300 g in total; makes the 150 g and 200 g weights | 1 set | calibration loads and the two weights W1, W2 | calibration loads aur do weights W1, W2 |
 | D2 | Digital balance, 0.1 g or better (chemistry lab) | 1 | weighing rings, tabs, springs, hanger | rings, tabs, springs, hanger tolna |
-| D3 | Steel rule 60 cm | 1 | fixed on the board: pointer readings | board par: pointer readings |
+| D3 | Steel rule 60 cm with mm marks, at most 31 mm wide and 1.8 mm thick (to fit the printed clips) | 1 | fixed on the board: pointer readings | board par: pointer readings |
 | D4 | Steel rule 30 cm | 1 | string jig and checking b | string jig aur b check karna |
 | D5 | Vernier caliper | 1 | measuring the link length a | link ki lambai a napna |
 | D6 | Set square and spirit level (a phone level app is fine) | 1 each | vertical and level checks | seedha aur level check |
 | D7 | Phone with camera + a phone stand or tripod | 1 | photos of readings; backup video | readings ki photo; backup video |
+| D8 | Plumb line: about 1 m of thread + a small weight (a pendulum bob or one slotted mass) | 1 | marking the true vertical | asli vertical ka nishaan |
+| D9 | 500 g test load: slotted masses, or a full 500 ml water bottle on a string | 1 | strength test of the pegs and the shelf | pegs aur shelf ka strength test |
 
 ### 5.5 Tools and the string jig
 *5.5 Tools aur string jig*
@@ -479,7 +482,7 @@ Give these tables to Director Ma'am. 'Qty' includes spares. Costs are rough esti
 | E2 | Hand drill with bits 2.5 mm (pilot), 3.5 mm and 4.5 mm | 1 | pilot holes; cleaning printed holes | pilot holes; printed holes saaf karna |
 | E3 | Screwdriver, pliers, scissors, craft knife, small file | 1 each | assembly | jodna |
 | E4 | Plank 400 x 60 x 18 mm + thin nails 1.5-2 mm x 25 mm + hammer | 1 | the string jig | string jig |
-| E5 | Masking tape, marker, pencil, logbook (bound notebook) | - | marking and records | nishaan aur records |
+| E5 | Masking tape, clear tape, marker, pencil, glue stick, logbook (bound notebook) | - | marking and records | nishaan aur records |
 | E6 | Safety goggles | 2 | drilling, cutting, hammering | drill, kaatna, hathoda |
 
 ### 5.6 Route game, computer and stall
@@ -488,13 +491,14 @@ Give these tables to Director Ma'am. 'Qty' includes spares. Costs are rough esti
 | # | Item | Qty | Used for | Kis kaam ka |
 |---|---|---|---|---|
 | F1 | Route_Game_Kit.pdf printed (26 A4 pages; print page 2 on A3 if you can) | 1 | the game | game |
-| F2 | 20 pens, scissors, a bowl for slips, a green paper strip (the shortcut), a whiteboard or chart | - | running the game | game chalana |
+| F2 | 20 pens, 20 paper clips, scissors, a bowl for slips, a green paper strip (the shortcut), a whiteboard or chart | - | running the game | game chalana |
 | F3 | A small prize (for example chocolates) | 1 | the player with the lowest total time | sabse kam total time wala player |
 | G1 | Laptop or desktop with Python 3.10 or newer, matplotlib and numpy | 1 | program and simulator | program aur simulator |
 | G2 | Excel or Google Sheets | 1 | the spreadsheet | spreadsheet |
 | G3 | Slicer software (Ultimaker Cura or PrusaSlicer, free) | 1 | printing | printing |
+| G4 | Paper printer (A4; A3 if possible) | 1 | game kit, prediction graph, results (poster panels need a print shop) | game kit, prediction graph, results (poster ke liye print shop) |
 | H1 | Tri-fold board 48 x 36 inches, or 3 chart papers, + prints of the poster panels | 1 | the stall poster | stall ka poster |
-| H2 | Table cloth, extension board, chargers, spare springs, rings, nails and strings | - | the stall | stall |
+| H2 | Table cloth, extension board, chargers, power bank, pen drive, spare springs, rings, nails and strings | - | the stall | stall |
 
 > **WARNING:** The springs decide whether the experiment works. Buy 8-10 from one pack and test them before anything else (chapter 9). If they are much stiffer than 20 N/m, the rise becomes small; if much softer, the stand may be too short. The spreadsheet re-plans everything for whatever springs you get.
 >
@@ -580,13 +584,13 @@ Student A leads the hardware (stand, springs, measurements). Student B leads the
    *Pieces A1-A4 kaato (ya kataao). Har kinaara itna ghiso ki haath ko na chubhe.*
 2. On the base, draw a pencil line across its width 100 mm from the back edge. The backboard will stand with its BACK face on this line.  
    *Base par, peeche ke kinaare se 100 mm par chaudaai mein pencil line kheencho. Backboard ka PEECHE wala face isi line par khada hoga.*
-3. Glue the bottom edge of the backboard, stand it on the line, and hold it upright with two L-brackets at the front corners (screws 3.5 x 30 mm, pilot holes 2.5 mm).  
-   *Backboard ke neeche wale kinaare par glue lagao, line par khada karo, aur saamne ke do kono par L-brackets se seedha pakdo (screws 3.5 x 30 mm, pilot holes 2.5 mm).*
-4. Glue and screw the two triangular braces behind the board, one near each side: one short edge on the base, the other against the board. Use 4 x 40 mm screws from below through the base.  
-   *Dono triangle braces board ke peeche, har side ke paas, glue aur screw karo: ek chhota kinaara base par, doosra board se lagta hua. Base ke neeche se 4 x 40 mm screws lagao.*
+3. Glue the bottom edge of the backboard, stand it on the line, and hold it upright with two L-brackets at the front corners (screws 3.5 x 12 mm, pilot holes 2.5 mm).  
+   *Backboard ke neeche wale kinaare par glue lagao, line par khada karo, aur saamne ke do kono par L-brackets se seedha pakdo (screws 3.5 x 12 mm, pilot holes 2.5 mm).*
+4. Glue and screw the two triangular braces behind the board, one near each side: one short edge on the base, the other against the board. Into each brace drive 2 screws 4 x 40 mm up through the base and 2 screws 3.5 x 30 mm through the board.  
+   *Dono triangle braces board ke peeche, har side ke paas, glue aur screw karo: ek chhota kinaara base par, doosra board se lagta hua. Har brace mein base ke neeche se 2 screws 4 x 40 mm aur board ke aar-paar se 2 screws 3.5 x 30 mm lagao.*
 5. **CHECK** with the set square (or a phone level) that the board is vertical before the glue sets.  
    *Glue sukhne se pehle set square (ya phone level) se **CHECK** karo ki board bilkul seedha khada hai.*
-6. Shelf: hold it against the FRONT face of the board at the very top, top surfaces level, so it sticks out 60 mm. Fix it with glue and two L-brackets underneath, about 12 cm from each side.  
+6. Shelf: hold it against the FRONT face of the board at the very top, top surfaces level, so it sticks out 60 mm. Fix it with glue and two L-brackets underneath, about 12 cm from each side (screws 3.5 x 12 mm).  
    *Shelf: board ke SAAMNE wale face par bilkul upar lagao, upar ki satah barabar, taaki 60 mm aage nikle. Glue aur neeche do L-brackets se lagao, har side se lagbhag 12 cm par.*
 7. Leave the glue to dry overnight. Next day, paste white chart paper on the front of the board.  
    *Glue ko raat bhar sookhne do. Agle din board ke aage safed chart paper chipka do.*
@@ -594,9 +598,9 @@ Student A leads the hardware (stand, springs, measurements). Student B leads the
    ***Top bar:** VP01 ko shelf ke aage wale kinaare par lagao, left-right beech mein, upar ka kinaara shelf ke upar barabar, pegs tumhari taraf. 4 holes ke nishaan lagao, 2.5 mm pilot holes karo, aur screw kar do.*
 9. **Plumb line:** hang a small weight on a thread from peg L. The thread shows the true vertical. Mark on the board where it hangs, from top to bottom.  
    ***Plumb line:** peg L se dhaage par chhota weight latkao. Dhaaga asli vertical dikhata hai. Board par upar se neeche tak nishaan lagao jahan woh latakta hai.*
-10. **Ruler:** place the 60 cm steel rule on the board along that mark, 0 at the top, its 0 close to the level of the peg tops. Fix it with the two VP02 clips (one near the top, one near 55 cm). Exact alignment of the 0 is not needed (the hanger offset H0 cancels it, chapter 9).  
-   ***Ruler:** 60 cm steel rule ko us nishaan ke saath board par rakho, 0 upar, aur 0 ko pegs ke top ke level ke paas. Do VP02 clips se lagao (ek upar ke paas, ek 55 cm ke paas). 0 ko bilkul theek milana zaroori nahi (hanger offset H0 ise cancel kar deta hai, chapter 9).*
-11. **Tray:** put VP04 on the base under the plumb line, line it with a folded cloth, and screw it down. Measure the space from the peg tops down to the tray (about 69 cm) and write it in the logbook.  
+10. **Ruler:** place the 60 cm steel rule on the board along that mark, 0 at the top, its 0 close to the level of the peg tops. Fix it with the two VP02 clips (one near the top, one near 55 cm; pan-head screws 3.5 x 12 mm). Exact alignment of the 0 is not needed (the hanger offset H0 cancels it, chapter 9).  
+   ***Ruler:** 60 cm steel rule ko us nishaan ke saath board par rakho, 0 upar, aur 0 ko pegs ke top ke level ke paas. Do VP02 clips se lagao (ek upar ke paas, ek 55 cm ke paas; pan-head screws 3.5 x 12 mm). 0 ko bilkul theek milana zaroori nahi (hanger offset H0 ise cancel kar deta hai, chapter 9).*
+11. **Tray:** put VP04 on the base under the plumb line, line it with a folded cloth, and screw it down (2 pan-head screws 3.5 x 12 mm). Measure the space from the peg tops down to the tray (about 69 cm) and write it in the logbook.  
    ***Tray:** VP04 ko base par plumb line ke neeche rakho, andar mudha hua kapda bichhao, aur screw kar do. Peg ke upar se tray tak ki jagah napo (lagbhag 69 cm) aur logbook mein likho.*
 12. **CHECK:** push the top of the stand gently: it must not wobble. Hang 500 g on peg L for a minute: the shelf must not bend.  
    ***CHECK:** stand ke upar dheere se dhakka do: hilna nahi chahiye. Peg L par ek minute 500 g latkao: shelf mudni nahi chahiye.*
@@ -643,6 +647,10 @@ On the 0.1 g balance weigh and write in the logbook: each candidate spring, each
 
 ### 9.4 Calibrate each candidate spring
 *9.4 Har candidate spring ko calibrate karo*
+
+> **IMPORTANT:** The peg caps are 12 mm wide. Most small springs have closed end loops narrower than that, which will not go onto a peg. Then use two extra identical rings: hang **ring S** on peg L and spring A from ring S; hang **ring B1** from ring Q and spring B from ring B1. Do this in calibration AND in the experiment, for both units. Each spring unit then contains two identical rings, so the units still match. In sheet 1, type ring Q's mass plus ring B1's mass in 'Mass of ring Q'. Ring S hangs on the peg, so its weight does not count.
+>
+> *Peg ke caps 12 mm chaude hain. Zyaadatar chhote springs ke band loops isse patle hote hain, jo peg par nahi chadhenge. Tab do extra ek jaisi rings use karo: **ring S** ko peg L par latkao aur spring A ko ring S se; **ring B1** ko ring Q se latkao aur spring B ko ring B1 se. Yeh calibration AUR experiment dono mein, dono units ke liye karo. Tab har spring unit mein do ek jaisi rings hoti hain, isliye units match rehte hain. Sheet 1 mein 'Mass of ring Q' mein ring Q aur ring B1 ka mass jod kar likho. Ring S peg par latakti hai, isliye uska weight nahi ginte.*
 
 ![Figure 6. Calibration set-ups for spring unit A (spring + ring P below it) and spring unit B (ring Q above it), and the shape of graph to expect. The graph is a model drawing, not data.](figs/fig_calibration.png)
 
@@ -699,9 +707,9 @@ On the 0.1 g balance weigh and write in the logbook: each candidate spring, each
 ### 10.2 Measure the link length a
 *10.2 Link ki lambai a napo*
 
-a is the distance from the TOP edge of the upper tab's ring hole to the BOTTOM edge of the lower tab's ring hole, with the pin in. Lay the assembled link flat, push one spare nail through each ring hole, pull the two nails apart gently by hand, and measure across the OUTSIDE of the two nails with the vernier. That reading is a. Do it 3 times and average. Expect about 3.0 cm.
+a is the distance from the TOP edge of the upper tab's ring hole to the BOTTOM edge of the lower tab's ring hole, with the pin in. Take rings P and Q out of the tab holes first (a ring and a nail may not both fit in one hole). Lay the link flat, push one spare nail through each ring hole, pull the two nails apart gently by hand, and measure across the OUTSIDE of the two nails with the vernier. That reading is a. Do it 3 times and average. Expect about 3.0 cm. Then put the rings back.
 
-> **Hinglish:** a, pin lage hone par, upar wale tab ke ring hole ke UPAR wale kinaare se neeche wale tab ke ring hole ke NEECHE wale kinaare tak ki doori hai. Jude hue link ko flat rakho, har ring hole mein ek spare keel daalo, dono keelon ko haath se dheere alag kheencho, aur vernier se dono keelon ke BAAHAR se napo. Wahi reading a hai. 3 baar karo aur average lo. Lagbhag 3.0 cm aana chahiye.
+> **Hinglish:** a, pin lage hone par, upar wale tab ke ring hole ke UPAR wale kinaare se neeche wale tab ke ring hole ke NEECHE wale kinaare tak ki doori hai. Pehle rings P aur Q ko tab holes se nikaal lo (ring aur keel dono ek hole mein shayad na aayein). Link ko flat rakho, har ring hole mein ek spare keel daalo, dono keelon ko haath se dheere alag kheencho, aur vernier se dono keelon ke BAAHAR se napo. Wahi reading a hai. 3 baar karo aur average lo. Lagbhag 3.0 cm aana chahiye. Phir rings wapas laga do.
 
 > **WHY:** Each nail presses against the far edge of its hole, exactly where the ring will press. So the outside distance across the nails equals the bearing-to-bearing length a.
 >
@@ -720,10 +728,10 @@ a is the distance from the TOP edge of the upper tab's ring hole to the BOTTOM e
    *Plank ke ek sire ke paas ek patli keel (nail 1) 15 mm gehri, seedhi thoko. Keel ki line ke bagal mein 30 cm rule tape se lagao.*
 2. For a length b, press nail 2 into the plank so that the distance from the FAR side of nail 1 to the FAR side of nail 2 is exactly b (read with the rule; check twice).  
    *Lambai b ke liye nail 2 ko aise gaado ki nail 1 ki DOOR wali side se nail 2 ki DOOR wali side tak doori theek b ho (rule se padho; do baar check karo).*
-3. Cut 60 cm of braid. Tie a loop (eye) about 2 cm long at one end with a double overhand loop knot. Put this eye over nail 1.  
-   *60 cm braid kaato. Ek sire par double overhand loop knot se lagbhag 2 cm ka loop (eye) baandho. Yeh eye nail 1 par daalo.*
-4. Take the line past nail 2, around it and back. Pull the line taut from nail 1. Holding it taut, tie the second double overhand loop knot about 2 cm from nail 2, with the new eye still around nail 2. Tighten slowly; the eye stays hugging the nail.  
-   *Line ko nail 2 ke aage le jaao, uske chaaron taraf ghuma kar wapas. Nail 1 se line ko tight kheencho. Tight pakde hue, nail 2 se lagbhag 2 cm par doosri double overhand loop knot baandho, naya eye nail 2 ke chaaron taraf hi rahe. Dheere tight karo; eye keel se chipka rahe.*
+3. Cut 60 cm of braid. Tie a loop (eye) about 3 cm long at one end with a double overhand loop knot. Put this eye over nail 1.  
+   *60 cm braid kaato. Ek sire par double overhand loop knot se lagbhag 3 cm ka loop (eye) baandho. Yeh eye nail 1 par daalo.*
+4. Take the line past nail 2, around it and back. Pull the line taut from nail 1. Holding it taut, tie the second double overhand loop knot about 3 cm from nail 2, with the new eye still around nail 2. Tighten slowly; the eye stays hugging the nail.  
+   *Line ko nail 2 ke aage le jaao, uske chaaron taraf ghuma kar wapas. Nail 1 se line ko tight kheencho. Tight pakde hue, nail 2 se lagbhag 3 cm par doosri double overhand loop knot baandho, naya eye nail 2 ke chaaron taraf hi rahe. Dheere tight karo; eye keel se chipka rahe.*
 5. Put a tiny drop of super glue on each knot. Trim the tails to 5 mm.  
    *Har gaanth par super glue ki ek chhoti boond lagao. Bache sire 5 mm tak kaat do.*
 6. Make the second string of the pair on the same nails straight away. Both strings of a pair must be equal.  
@@ -733,9 +741,9 @@ a is the distance from the TOP edge of the upper tab's ring hole to the BOTTOM e
 8. Store the pair on a labelled card with a VP06 tag showing b. Repeat for every b on your list (sheet 2 gives 'make strings from b = ... to ...').  
    *Pair ko label wale card par VP06 tag ke saath rakho jis par b likha ho. List ke har b ke liye repeat karo (sheet 2 'make strings from b = ... to ...' batati hai).*
 
-> **TIP:** The eyes must slip over the peg cap (12 mm wide), so make them at least 2 cm long. Because each eye is tied while it hugs a nail, b is set by the nails, not by where the knot lands.
+> **TIP:** The eyes must slip over the peg cap (12 mm wide), so make them about 3 cm long (a 2 cm eye only just fits). Because each eye is tied while it hugs a nail, b is set by the nails, not by where the knot lands.
 >
-> *Eyes ko peg ke cap (12 mm chauda) par se nikalna hai, isliye kam se kam 2 cm lambi banao. Kyunki har eye keel se chipke hue baandhi jaati hai, b keelon se tay hota hai, gaanth kahan padi usse nahi.*
+> *Eyes ko peg ke cap (12 mm chauda) par se nikalna hai, isliye lagbhag 3 cm lambi banao (2 cm wali mushkil se jaati hai). Kyunki har eye keel se chipke hue baandhi jaati hai, b keelon se tay hota hai, gaanth kahan padi usse nahi.*
 
 ## 11. Your own prediction, made before measuring
 *11. Tumhari apni prediction, measure karne se pehle*
@@ -761,10 +769,10 @@ a is the distance from the TOP edge of the upper tab's ring hole to the BOTTOM e
 ### 12.1 Assemble the network
 *12.1 Network jodo*
 
-1. Hang spring A's top hook on peg L. Ring P is on its bottom hook. The upper link tab hangs from ring P.  
-   *Spring A ka upar wala hook peg L par latkao. Ring P uske neeche wale hook par hai. Upar wala link tab ring P se latakta hai.*
-2. With the nail in, the lower tab holds ring Q. Hang spring B's top hook on ring Q, ring E on spring B's bottom hook, and the hanger (with pointer) on ring E.  
-   *Keel lagi ho toh neeche wala tab ring Q pakadta hai. Spring B ka upar wala hook ring Q par, ring E spring B ke neeche wale hook par, aur hanger (pointer ke saath) ring E par latkao.*
+1. Hang spring A's top hook on peg L (or on ring S, if you use it). Ring P is on its bottom hook. The upper link tab hangs from ring P.  
+   *Spring A ka upar wala hook peg L par latkao (ya ring S par, agar use kar rahe ho). Ring P uske neeche wale hook par hai. Upar wala link tab ring P se latakta hai.*
+2. With the nail in, the lower tab holds ring Q. Hang spring B's top hook on ring Q (or on ring B1 hanging from ring Q), ring E on spring B's bottom hook, and the hanger (with pointer) on ring E.  
+   *Keel lagi ho toh neeche wala tab ring Q pakadta hai. Spring B ka upar wala hook ring Q par (ya ring Q se latki ring B1 par), ring E spring B ke neeche wale hook par, aur hanger (pointer ke saath) ring E par latkao.*
 3. Safety string S-Q: top eye over peg R, bottom eye onto ring Q. Safety string P-E: top eye onto ring P, bottom eye onto ring E. Use the split-ring pliers.  
    *Safety string S-Q: upar wali eye peg R par, neeche wali eye ring Q par. Safety string P-E: upar wali eye ring P par, neeche wali eye ring E par. Split-ring pliers use karo.*
 4. Lead the pin's thread sideways to the edge of the stand, so pulling it does not touch anything.  
